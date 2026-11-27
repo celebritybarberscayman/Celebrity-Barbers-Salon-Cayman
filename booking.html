@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book your next appointment at Celebrity Barbers & Salon.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <title>Booking | Celebrity Barbers & Salon</title>
+</head>
+<body>
+<div class="wrapper">
+
+<header>
+    <div class="container">
+        <div class="header-content">
+            <a href="index.html" class="logo">Celebrity <span>Barbers</span></a>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="barbering-salon.html">Barbering & Salon</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</header>
+<main>
+
+<section class="page-banner">
+    <div class="container">
+        <h1>Book an Appointment</h1>
+        <p>Ready for a fresh new look? Schedule your visit with Celebrity Barbers & Salon. Choose your preferred service, select a convenient date, and let our team take care of the rest.</p>
+    </div>
+</section>
+<section class="section">
+    <div class="container">
+        <h2 class="section-title">Appointment Details</h2>
+
+<form class="booking-form" action="https://script.google.com/macros/s/AKfycbzrnZEJKfx9w65RO1P7-0_s8dqywMZDRqeW9LqMfLJ2V8XFRst4lwI88ji6uAdFdKYwrQ/exec" method="POST" target="bookingResponse" onsubmit="document.getElementById('bookingMessage').textContent='Sending your booking request...'; window.bookingSubmitted=true;">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+<label for="service">Select a Service</label>
+<select id="service" name="service" required>
+    <option value="">Choose a service</option>
+    <option value="haircut">Haircut & Styling</option>
+    <option value="beard">Beard Grooming</option>
+    <option value="coloring">Hair Coloring</option>
+    <option value="shampoo">Shampoo & Conditioning</option>
+    <option value="children">Children's Haircuts</option>
+    <option value="womens">Women's Hairstyling</option>
+    <option value="treatment">Hair Treatments</option>
+</select>
+
+<label for="date">Preferred Appointment Date</label>
+<input type="date" id="date" name="date" required>
+
+<label for="time">Preferred Appointment Time</label>
+<select id="time" name="time" required>
+    <option value="">Choose a time</option>
+    <option value="09:00">9:00 AM</option>
+    <option value="10:00">10:00 AM</option>
+    <option value="11:00">11:00 AM</option>
+    <option value="12:00">12:00 PM</option>
+    <option value="13:00">1:00 PM</option>
+    <option value="14:00">2:00 PM</option>
+    <option value="15:00">3:00 PM</option>
+    <option value="16:00">4:00 PM</option>
+    <option value="17:00">5:00 PM</option>
+    <option value="18:00">6:00 PM</option>
+    <option value="19:00">7:00 PM</option>
+    <option value="20:00">8:00 PM</option>
+    <option value="21:00">9:00 PM</option>
+    <option value="22:00">10:00 PM</option>
+</select>
+<label for="message">Additional Notes (Optional)</label>
+<textarea id="message" name="message" rows="5" placeholder="Tell us about your preferred style or any special requests..."></textarea>
+<button type="submit" class="btn">Submit Booking</button>
+<iframe name="bookingResponse" id="bookingResponse" style="display:none;" onload="if (window.bookingSubmitted) { document.getElementById('bookingMessage').textContent='Your booking request has been sent! We will review it and contact you soon.'; window.bookingSubmitted=false; document.querySelector('.booking-form').reset(); }"></iframe>
+<p id="bookingMessage" role="status"></p>
+        </form>
+    </div>
+</section>
+</main>
+<section class="section">
+    <div class="container">
+        <h2 class="section-title">Our Opening Hours</h2>
+        <p>
+            Celebrity Barbers & Salon is open every day of the week,
+            providing flexible appointment times to fit your schedule.
+            Visit us daily from 9:00 AM to 10:00 PM.
+        </p>
+    </div>
+</section>
+<footer>
+    <div class="container">
+        <p>&copy; 2026 Celebrity Barbers & Salon. All Rights Reserved.</p>
+    </div>
+</footer>
+</div>
+</body>
+</html>
